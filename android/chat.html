@@ -1,0 +1,159 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"><title>大肥鱼</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;color:#20385d;--blue:#416de7;--light:#617594;background:linear-gradient(#edf5ff,#f1f6fd 55%,#e8f1ff);font:16px/1.55 system-ui,sans-serif}body>*{margin:0 auto;width:100%;max-width:700px}button,textarea,input{font:inherit;border:0;color:inherit;background:none}button{cursor:pointer;padding:0}button:disabled{opacity:.52}button:active{transform:scale(.98)}input,textarea{outline:none}input:focus,textarea:focus{box-shadow:inset 0 0 0 2px #b0c7fc}h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:1px}h2{font-size:18px}h3{font-size:16px}small,.note{font-size:13px;color:var(--light)}.row,header,footer{display:flex;align-items:center;gap:11px}.grow{min-width:0;flex:1}.avatar{width:46px;height:46px;border-radius:50%;object-fit:cover}.main{color:white;font-weight:600;background:var(--blue);border-radius:16px;padding:13px 18px;box-shadow:0 6px 16px #2550ad20}svg{display:block}.wave{width:100%;position:absolute;bottom:0;left:0;z-index:-1;pointer-events:none}#gate{flex:1;overflow:auto;padding:22px;display:flex;align-items:center;justify-content:center}#entry{max-width:380px;width:100%;text-align:center;padding:24px 4px;margin:auto}#entry .avatar{width:108px;height:108px;border:5px solid #fff;box-shadow:0 12px 32px #476cad22;margin-bottom:11px}#entry h1{margin-bottom:4px}#entry label{display:block;text-align:left;font-size:14px;font-weight:600;margin:34px 0 9px}#pass{width:100%;background:white;border-radius:16px;padding:16px 13px;font-size:16px;text-align:center;font-family:monospace;letter-spacing:.6px}#entry button{width:100%;margin:14px 0}#loginErr,#error{color:#ae423c;font-size:13px}#loginErr{margin-top:6px}header{padding:12px 17px;border-bottom:1px solid #dae5f7}header small{display:flex;align-items:center;gap:6px;font-size:12px}header small:before{content:'';width:7px;height:7px;border-radius:50%;background:#a6b8d2}header .ok:before{background:#2db78c}#more{width:43px;height:43px;border-radius:50%;background:#ffffffb0;display:grid;place-items:center;color:#426092}#feed{overflow:auto;flex:1;min-height:0;padding:14px 15px 12px;overscroll-behavior:contain}#empty{text-align:center;padding:clamp(35px,13vh,120px) 10px 20px}#empty .avatar{width:90px;height:90px;border:4px solid white;margin-bottom:8px}#empty h2{margin-bottom:6px}#older, time{display:block;text-align:center;margin:7px auto 14px;color:#6c809f;font-size:12px}#older{padding:6px 14px;background:#ffffffa0;border-radius:20px}.msg{display:flex;align-items:flex-start;gap:9px;margin-bottom:14px}.msg.mine{justify-content:flex-end}.msg .avatar{height:34px;width:34px}.msg p{background:white;border-radius:6px 18px 18px 18px;padding:11px 14px;max-width:79%;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;box-shadow:0 3px 8px #17274606}.msg.mine p{background:#436ee1;color:white;border-radius:18px 6px 18px 18px}#pending{margin:6px 0;color:var(--light);font-size:13px;text-align:center}footer{background:#f9fbff;padding:11px 13px calc(11px + env(safe-area-inset-bottom));align-items:flex-end;gap:9px}textarea{border-radius:20px;background:#e9f0fa;padding:11px 14px;resize:none;max-height:135px;min-height:46px;line-height:24px}#go{height:46px;width:46px;padding:11px}#go svg{width:24px}#error{padding:9px 16px;background:#fff6ed}dialog{border:none;margin:auto auto 0;border-radius:28px 28px 0 0;padding:22px 22px calc(24px + env(safe-area-inset-bottom));color:inherit;background:#f7faff;max-height:93%;overflow:auto;max-width:min(100%,600px);width:100%}dialog::backdrop{background:#11274d59}#close{width:34px;height:34px;font-size:22px;line-height:1;background:#e6eef9;border-radius:50%}.box{margin:15px 0;background:#fff;border-radius:19px;padding:16px}#bars{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:10px;font-size:14px;margin-top:14px}progress{width:100%;height:9px;appearance:none;border:0}progress::-webkit-progress-bar{background:#edf2fa;border-radius:9px}progress::-webkit-progress-value{background:#6384e1;border-radius:9px}input[type=checkbox]{accent-color:var(--blue);width:22px;height:22px}#fresh{color:var(--blue);font-size:14px}#newest{position:fixed;right:18px;bottom:84px;background:white;padding:7px 15px;color:var(--blue);border-radius:25px;font-size:13px;box-shadow:0 4px 20px #152b581f;width:auto}[hidden]{display:none!important}
+/*STYLE*/</style></head><body>
+<svg class="wave" viewBox="0 0 390 242" preserveAspectRatio="none"><path fill="#dceaff" d="M0 39 Q81 6 191 56T390 28V242H0Z"/><path fill="#cfdefc" d="M0 113Q100 152 202 109T390 98V242H0Z"/><path fill="#bdd4fd" d="M0 159Q98 139 210 179T390 170V242H0Z"/></svg>
+<div id="gate"><form id="entry"><img class="avatar" id="face" src="data:image/jpeg;base64,AVATAR"><h1>大肥鱼</h1><p class="note">这里只有你和小鲸鱼</p><label for="pass">私人访问码</label><input id="pass" placeholder="输入或粘贴访问码" type="password" autocomplete="off" required maxlength="48"><p id="loginErr" role="alert"></p><button class="main" id="unlock">进入私聊</button><p class="note">本机登录后自动记住，下次直接打开对话</p></form></div>
+<header hidden id="head"><img class="avatar"><div class="grow"><h2>大肥鱼</h2><small id="state">连接中…</small></div><button id="more" aria-label="小鲸鱼的近况"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M2 8q2.5-3 5 0t5 0 5 0 5 0M2 13q2.5-3 5 0t5 0 5 0 5 0M2 18q2.5-3 5 0t5 0 5 0 5 0"/></svg></button></header>
+<main id="feed" hidden><button hidden id="older">查看更早的消息</button><div hidden id="empty"><img class="avatar"><h2>今天想聊点什么？</h2></div><div id="rows"></div><div hidden id="pending"></div></main>
+<button id="newest" hidden>新消息 ↓</button><div hidden id="error" role="alert"></div>
+<footer hidden id="composer"><textarea class="grow" id="input" rows="1" maxlength="2000" placeholder="和大肥鱼说点什么…" aria-label="消息"></textarea><button class="main" disabled id="go" aria-label="发送"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4M5 11l7-7 7 7"/></svg></button></footer>
+<section id="panel" hidden></section>
+<nav id="tabs" hidden aria-label="私聊导航"></nav>
+<dialog id="settings"><div class="row"><h2 class="grow">小鲸鱼的近况</h2><button id="close" aria-label="关闭">×</button></div>
+<div class="box"><div class="row"><img class="avatar"><div class="grow"><h3 id="phase">潮汐</h3><small id="time">读取心境中…</small></div><button id="fresh">刷新</button></div><div id="dimensions" hidden><h3>心境各维度</h3><div id="bars"></div></div></div>
+</dialog>
+<script>
+const $=id=>document.getElementById(id),feed=$('feed'),input=$('input'),face=$('face'),key='fishone'
+document.querySelectorAll('img').forEach(el=>el.src=face.src)
+// Existing sessions from the original package always belong to /one/.
+const account=localStorage.instance==='two'?'two':'one'
+let leaving=false
+let token=localStorage[key]||'',first=0,last=0,stamp=0,cache=[],active=true,busy=false,live=false,request,timer,pendingTimer,attempt
+function status(s,ok=false){$('state').textContent=s;$('state').className=ok?'ok':''}
+function clear(){
+ leaving=true;active=false;token='';clearTimeout(timer);request?.abort()
+ window.FishAlerts?.leave();localStorage.clear();sessionStorage.clear()
+ document.body.replaceChildren();location.reload()
+}
+async function api(path,body,signal,instance=account){
+ if(leaving||(!token&&path!=='login')||(token&&instance!==account))throw Error('session')
+ const r=await fetch('/'+instance+'/'+path,{method:body===undefined?'GET':'POST',headers:{'X-Session':token,'Content-Type':'application/json'},body,signal:signal||AbortSignal.timeout(16000),redirect:'error',cache:'no-store'})
+ if(!r.ok){if(r.status===401&&token)clear();throw Error(String(r.status))}
+ const data=await r.json()
+ if(leaving)throw Error('session')
+ return data
+}
+$('entry').onsubmit=async e=>{
+ e.preventDefault();$('unlock').disabled=true;$('loginErr').textContent=''
+ try{
+  const code=$('pass').value.trim()
+  if(!code)throw Error('401')
+  const instance='one',result=await api('login',code,undefined,instance)
+  if(!result.token)throw Error('session')
+  localStorage.clear();sessionStorage.clear()
+  localStorage.instance=instance;localStorage[key]=result.token
+  $('pass').value='';location.reload()
+ }
+ catch(e){$('loginErr').textContent=e.message==='401'?'访问码不正确，请核对后重试':e.message==='429'?'尝试过多，请稍后再试':'暂时连不上服务器，请检查网络';$('unlock').disabled=false}
+}
+function draw(r,prev){
+ const frag=document.createDocumentFragment(),mine=r[1]==='owner'
+ if(r[4]-prev>300||!prev){
+  const t=document.createElement('time'),date=new Date(r[4]*1000)
+  t.textContent=(date.toDateString()===new Date().toDateString()?'':(date.getMonth()+1)+'月'+date.getDate()+'日 ')+date.toTimeString().slice(0,5);frag.append(t)
+ }
+ const m=document.createElement('div');m.className='msg'+(mine?' mine':'')
+ if(!mine){const img=face.cloneNode();img.removeAttribute('id');m.append(img)}
+ const p=document.createElement('p');p.textContent=r[3];m.append(p);frag.append(m);return frag
+}
+function bottom(){feed.scrollTop=feed.scrollHeight;$('newest').hidden=true}
+$('newest').onclick=bottom
+feed.onscroll=()=>{if(feed.scrollHeight-feed.scrollTop-feed.clientHeight<60)$('newest').hidden=true}
+function append(rows){
+ const down=feed.scrollHeight-feed.scrollTop-feed.clientHeight<85
+ for(const r of rows){
+  if(r[0]<=last)continue
+  if(!first)first=r[0];last=r[0];$('rows').append(draw(r,stamp));stamp=r[4];cache.push(r)
+ }
+ cache=cache.slice(-100)
+ $('older').hidden=first<=1;$('empty').hidden=!!last||!live
+ if(rows.length){
+  try{localStorage.historyCache=JSON.stringify(cache)}catch{}
+  if(down||rows.some(r=>r[1]==='owner'))bottom();else $('newest').hidden=false
+  clearTimeout(pendingTimer)
+  const waiting=cache.at(-1)?.[1]==='owner'&&Date.now()/1000-stamp<85
+  $('pending').hidden=!waiting;$('pending').textContent='等待大肥鱼回复…'
+  if(waiting)bottom();if(waiting)pendingTimer=setTimeout(()=>{$('pending').textContent='暂时还没有回复'},85000)
+ }
+}
+$('older').onclick=async()=>{
+ $('older').disabled=true
+ try{const before=first,{rows}=await api('messages?Before='+before)
+ if(!rows.length){$('older').hidden=true;return}
+ const h=feed.scrollHeight
+ $('rows').prepend(...rows.map((r,i)=>draw(r,rows[i-1]?.[4]||0)))
+ first=rows[0][0];$('older').hidden=first<=1;feed.scrollTop+=feed.scrollHeight-h
+ }catch{status('旧消息加载失败')}finally{$('older').disabled=false}
+}
+function notify(){if(localStorage.alerts!=='off'&&live)window.FishAlerts?.ready(account,token,'owner',last);else if(localStorage.alerts==='off')window.FishAlerts?.leave()}
+
+async function poll(wait=false){
+ if(!active||!token)return
+ clearTimeout(timer);request?.abort()
+ const c=request=new AbortController(),timeout=setTimeout(()=>c.abort(),26000)
+ try{
+  const {rows}=await api('messages?After='+last+'&Wait='+(wait?1:0),undefined,c.signal)
+  if(c!==request||!active||leaving)return
+  live=rows.length<50;append(rows);status(live?'已连接':'同步中…',live);notify()
+  timer=setTimeout(()=>poll(live),80)
+ }catch(e){if(c===request&&active){live=false;status('离线 · 正在重连');timer=setTimeout(()=>poll(),3500)}}
+ finally{clearTimeout(timeout)}
+}
+window.roomVisibility=v=>{if(v===active)return;active=v;clearTimeout(timer);request?.abort();if(v)poll()}
+function resize(){input.style.height='auto';input.style.height=input.scrollHeight+'px';$('go').disabled=busy||!input.value.trim()}
+input.oninput=resize
+input.onkeydown=e=>{if(!e.isComposing&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();send()}}
+$('go').onclick=send
+async function send(){
+ const body=input.value.trim()
+ if(!body||busy)return
+ $('error').hidden=true;busy=true;resize()
+ if(body!==attempt?.body)attempt={body,nonce:Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('')}
+ try{await api('messages',JSON.stringify(attempt));attempt=null;if(input.value.trim()===body)input.value='';poll()}
+ catch(e){$('error').hidden=false;$('error').textContent=e.message==='429'?'消息较多，请稍候再试':e.message==='400'?'暂不支持斜杠指令':'发送未确认，内容已保留，可重新发送'}
+ finally{busy=false;resize()}
+}
+window.closeSheet=()=>{if(!$('settings').open)return false;$('settings').close();return true}
+$('close').onclick=window.closeSheet
+$('more').onclick=()=>{$('settings').showModal();refresh()}
+$('fresh').onclick=refresh
+const moodIcons=/*TIDE_ICONS*/
+const palette={joy:'#7865e7',stress:'#ee819a',social:'#37aeac',attachment:'#6c98eb',curiosity:'#ab76df',reflection:'#5486d1',duty:'#49aa89',intimacy:'#d879ae'}
+async function refresh(){
+ if($('fresh').disabled)return
+ $('fresh').disabled=true
+ $('time').textContent='正在更新…'
+ try{
+  const response=await api('view/state'),s=response.data??response
+  if(!s.drives||!s.names||s.configured===false)throw Error('no state')
+  const rows=document.createDocumentFragment()
+  for(const [key,path] of Object.entries(moodIcons)){
+   const n=s.drives[key]
+   if(!Number.isFinite(n))continue
+   const label=el('span',rows)
+   label.style.color=palette[key]
+   label.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>'
+   el('span',rows,s.names[key]||key)
+   const bar=el('progress',rows)
+   bar.max=100;bar.value=n;bar.style.setProperty('--tone',palette[key])
+   bar.setAttribute('aria-label',s.names[key]||key)
+   el('strong',rows,n.toFixed(1))
+  }
+  if(!rows.childElementCount)throw Error('empty')
+  $('bars').replaceChildren(rows)
+  $('dimensions').hidden=false
+  $('phase').textContent='潮汐 · '+(s.phase||'当前状态')
+  $('time').textContent=(Number.isFinite(s.drives.fatigue)?'疲劳 '+s.drives.fatigue.toFixed(1)+' · ':'')+'更新于 '+new Date().toTimeString().slice(0,5)
+ }catch{
+  $('time').textContent='未能更新，请稍后重试'
+ }finally{$('fresh').disabled=false}
+}
+async function logout(){if(confirm('退出会清空这台手机的聊天缓存，服务器记录保留。继续输入其他访问码？')){try{await api('logout','');clear()}catch{alert('未能退出，请联网重试')}}}
+/*NAV*/
+if(token){
+ $('gate').hidden=true;for(const id of ['head','feed','composer'])$(id).hidden=false
+ try{append(JSON.parse(localStorage.historyCache||'[]'));bottom()}catch{}
+ poll()
+}
+</script></body></html>

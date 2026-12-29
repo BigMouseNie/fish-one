@@ -1,0 +1,2 @@
+pywin32==312
+cryptography==51.0.1

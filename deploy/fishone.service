@@ -1,0 +1,23 @@
+[Unit]
+Description=FishOne private conversation
+After=network-online.target
+
+[Service]
+WorkingDirectory=/opt/fishone
+User=fishone
+Group=fishone
+EnvironmentFile=/etc/fishone.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/fishone/venv/bin/python -u /opt/fishone/app.py
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=20
+UMask=0077
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/fishone/data /opt/fishone/.cache
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,22 @@
+#view #inspect summary{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;list-style:none}
+#view #inspect summary::-webkit-details-marker{display:none}
+#view #inspect summary::after{content:"";width:8px;height:8px;margin-right:5px;border:solid currentColor;border-width:0 1.8px 1.8px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .18s;opacity:.75}
+#view #inspect[open] summary::after{transform:rotate(225deg)}
+html,body{overscroll-behavior-y:none}
+body header .controlGlass,body main footer,#integrity,#scopeInfo,#recent>details,
+.widget:not(.fixed) .corner,[data-slot]>span:first-child>svg:last-child:not(:first-child){display:none!important}
+body>main{transition:translate .28s cubic-bezier(.2,.8,.3,1)}
+body>main.pulling,body>main.pulling~#pullHint{transition:none}
+#pullHint{position:fixed;inset:0 0 auto;height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:9px;color:var(--accent,#4668c4);font:550 13px/20px system-ui;pointer-events:none;transition:height .28s cubic-bezier(.2,.8,.3,1)}
+#pullHint::before{content:"";width:8px;height:8px;border:2px solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
+#pullHint[data-state=ready]::before{transform:translateY(2px) rotate(225deg)}
+#pullHint[data-state=busy]::before{width:13px;height:13px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:pullSpin .65s linear infinite}
+#pullHint[data-state=done]::before{display:none}
+@keyframes pullSpin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){body>main,#pullHint,#pullHint::before{transition:none}}
+#view .linkedMetric{position:relative}
+#view .linkedMetric .metricLink{position:absolute;inset:0;display:block;border:0;background:transparent;box-shadow:none;padding:0;width:100%;height:100%;border-radius:inherit;cursor:pointer}
+#view .linkedMetric .metricLink::after{content:"";position:absolute;right:10px;top:50%;width:6px;height:6px;border:solid var(--accent);border-width:1.6px 1.6px 0 0;transform:translateY(-50%) rotate(45deg)}
+#view .linkedMetric .metricLink:active{background:#7584de15}
+#view .metricReset:not([hidden]){display:block;font:550 13px/1.5 system-ui;padding:8px 12px;margin:10px 0;color:var(--accent);background:var(--soft);border:0;border-radius:12px}
+#view #inspect,#view #recent{scroll-margin-top:12px}
